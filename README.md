@@ -4,6 +4,8 @@ EKAYA VS Code 확장의 **`.vsix` 배포 전용 레포**입니다. 소스는 공
 
 받을 곳은 [Releases](https://github.com/ekaya-labs/ekaya-vscode-release/releases) 입니다.
 
+> **아직 게시된 릴리스가 없습니다**(2026-12-01 기준). 첫 릴리스 `tasks/v0.1.0`을 준비하고 있습니다.
+
 ## 확장
 
 | 확장 | 하는 일 |
